@@ -1,0 +1,75 @@
+e 1 octagon eigenvalue -6865460053157566890527852735693/8535746601912181993079082301874947338
+e 1 poles (1,)
+h 1 J 1 first failure None
+e 1 poles (1, 2, 3, 4, 5)
+h 1 J 1 first failure None
+h 2 J 2 first failure None
+h 3 J 9 first failure None
+h 4 J 14 first failure None
+h 5 J 19 first failure None
+e 1 poles (1, 5, 6)
+h 1 J 1 first failure None
+h 5 J 2 first failure None
+h 6 J 9 first failure None
+e 1 poles (1, 3, 4, 5)
+h 1 J 2 first failure None
+h 3 negative for all relevant spins >= 12
+h 4 J 10 first failure None
+h 5 J 14 first failure None
+e 1 poles (1, 2, 14)
+h 1 J 1 first failure None
+h 2 J 2 first failure None
+h 14 J 4 first failure None
+e 1 poles (100, 300, 401)
+h 100 J 1 first failure None
+h 300 J 18 first failure None
+h 401 J 8 first failure None
+e 1 poles (100, 300, 401, 502)
+h 100 J 1 first failure None
+h 300 J 20 first failure (6, -1)
+h 401 J 25 first failure None
+h 502 J 14 first failure None
+e 1 poles (1, 6, 23, 111)
+h 1 J 1 first failure None
+h 6 J 2 first failure None
+h 23 J 5 first failure None
+h 111 J 13 first failure None
+e 2 octagon eigenvalue -57312498840250438936258391460404726446426758404691001340133512281/6582299020641043325680049386669068486310706583206995953528628228311207
+e 2 poles (1,)
+h 1 J 1 first failure None
+e 2 poles (1, 2, 3, 4, 5)
+h 1 J 1 first failure None
+h 2 J 1 first failure None
+h 3 J 9 first failure None
+h 4 J 15 first failure None
+h 5 J 21 first failure None
+e 2 poles (1, 5, 6)
+h 1 J 1 first failure None
+h 5 J 1 first failure (0, -1)
+h 6 J 9 first failure None
+e 2 poles (1, 3, 4, 5)
+h 1 J 1 first failure None
+h 3 negative for all relevant spins >= 11
+h 4 J 10 first failure None
+h 5 J 15 first failure None
+e 2 poles (1, 2, 14)
+h 1 J 1 first failure None
+h 2 J 1 first failure None
+h 14 J 11 first failure (2, -1)
+e 2 poles (100, 300, 401)
+h 100 J 1 first failure None
+h 300 J 17 first failure None
+h 401 J 8 first failure None
+e 2 poles (100, 300, 401, 502)
+h 100 J 1 first failure None
+h 300 J 19 first failure (6, -1)
+h 401 J 26 first failure None
+h 502 J 15 first failure None
+e 2 poles (1, 6, 23, 111)
+h 1 J 1 first failure None
+h 6 J 1 first failure (0, -1)
+h 23 J 10 first failure (2, -1)
+h 111 J 52 first failure (0, -1)
+e 1 negative pivot at h, index, value (Fraction(10, 1), 2, Fraction(-3997776, 3265249))
+e 2 negative pivot at h, index, value (Fraction(10, 1), 2, Fraction(-421032722120, 72491793049))
+PASS 1242 decomposition identities, 16 finite decisions, prefix pivots, eight-point strict counterexamples

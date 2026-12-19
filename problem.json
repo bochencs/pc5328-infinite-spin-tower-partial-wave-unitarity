@@ -1,0 +1,18 @@
+{
+  "id": "PC-005328",
+  "title": "Necessary and sufficient pole-distribution conditions for partial-wave unitarity of infinite-spin-tower amplitudes",
+  "statement": "For tree-level scattering of massless scalars in four spacetime dimensions, let μ₁<μ₂<… be positive massive pole positions in mass-squared units. Use s,t,u for the Mandelstam invariants. Consider the color-ordered amplitude A(s,t)=−(s+t)/(st)∏_N[μ_N(μ_N−s−t)/((μ_N−s)(μ_N−t))] and its fully crossing-symmetric analogue B(s,t,u)=−1/(stu)∏_N[((μ_N+s)(μ_N+t)(μ_N+u))/((μ_N−s)(μ_N−t)(μ_N−u))], where s+t+u=0. Allow finite sequences and infinite sequences whose normalized products converge locally uniformly away from their poles to meromorphic amplitudes. At every massive s-channel pole s=μ_k expand the residue in P_j(1+2t/μ_k), where P_j is the Legendre polynomial of degree j. Tree-level partial-wave unitarity requires all coefficients to be nonnegative. Adjacent spacing of at least μ₁ is necessary, and some sparse spectra satisfying it fail in the fully symmetric case. For each product, characterize the unitary spectra by necessary and sufficient conditions expressed directly in terms of the pole locations.",
+  "sources": [
+    {
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2607.27300",
+      "role": "posed"
+    },
+    {
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2609.29919",
+      "role": "progress"
+    }
+  ]
+}
